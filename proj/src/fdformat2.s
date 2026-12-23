@@ -139,7 +139,7 @@ set_ejectall2:
 ;-------------------------------------
 ; drive_eject
 ;    in:
-;       d1.b drive number (0..3)
+;       a4 drive work
 ;-------------------------------------
 drive_eject:
 	bsr		check_drive_empty
